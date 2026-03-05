@@ -1,21 +1,69 @@
-# 💫 About Me:
-🚀 Actively seeking Software Engineering opportunities (Backend / Full Stack / Java-based roles)<br><br>💻 Strong foundation in Data Structures & Algorithms (Java) with consistent problem-solving practice<br><br>🛠️ Currently building real-world projects (including scalable backend systems and web apps)<br><br>☁️ Exploring cloud technologies, system design, and deployment workflows (CI/CD, Nginx, Linux)<br><br>🤝 Open to collaborations, internships, and full-time roles — feel free to reach out!
+# 👋 Hi, I'm Aditya Umesh
 
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/aditya-umesh-b577651a8) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:umeshaditya72@gmail.com) [![WhatsApp](https://img.shields.io/badge/WhatsApp-%2325D366.svg?logo=whatsapp&logoColor=white)](https://wa.me/917483090051)
-
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Aditya-1708&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Aditya-1708&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Aditya-1708&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Aditya-1708&limit=5&theme=dark&combine_all_yearly_contributions=true)
+💻 Software Engineer (Backend / Full Stack)  
+🚀 Passionate about building scalable backend systems and real-world web applications.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Aditya-1708&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🚀 About Me
+
+- 💼 Actively seeking **Software Engineering roles** (Backend / Full Stack / Java)
+- 🧠 Strong foundation in **Data Structures & Algorithms (Java)**
+- 🛠️ Building **real-world projects** with scalable backend architectures
+- ☁️ Exploring **Cloud, System Design, and DevOps workflows**
+- 🔧 Hands-on with **Linux servers, Nginx, CI/CD pipelines, and deployment**
+- 🤝 Open to **internships, collaborations, and full-time opportunities**
+
+---
+
+## 🌐 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aditya%20Umesh-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/aditya-umesh-b577651a8)
+[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:umeshaditya72@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-green?style=for-the-badge&logo=whatsapp)](https://wa.me/917483090051)
+
+---
+
+# 🧑‍💻 Tech Stack
+
+### Languages
+![Java](https://img.shields.io/badge/Java-orange?style=for-the-badge&logo=openjdk)
+![JavaScript](https://img.shields.io/badge/JavaScript-black?style=for-the-badge&logo=javascript)
+![TypeScript](https://img.shields.io/badge/TypeScript-blue?style=for-the-badge&logo=typescript)
+
+### Backend
+![NodeJS](https://img.shields.io/badge/Node.js-green?style=for-the-badge&logo=node.js)
+![Postgres](https://img.shields.io/badge/PostgreSQL-blue?style=for-the-badge&logo=postgresql)
+![MongoDB](https://img.shields.io/badge/MongoDB-darkgreen?style=for-the-badge&logo=mongodb)
+![Nginx](https://img.shields.io/badge/Nginx-green?style=for-the-badge&logo=nginx)
+
+### Frontend
+![React](https://img.shields.io/badge/React-black?style=for-the-badge&logo=react)
+![Next JS](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-blue?style=for-the-badge&logo=tailwind-css)
+
+### Dev & Deployment
+![Git](https://img.shields.io/badge/Git-orange?style=for-the-badge&logo=git)
+![Netlify](https://img.shields.io/badge/Netlify-black?style=for-the-badge&logo=netlify)
+![Vercel](https://img.shields.io/badge/Vercel-black?style=for-the-badge&logo=vercel)
+![NPM](https://img.shields.io/badge/NPM-red?style=for-the-badge&logo=npm)
+
+---
+
+# 📊 GitHub Stats
+
+![](https://github-readme-stats.vercel.app/api?username=Aditya-1708&theme=tokyonight&show_icons=true)
+
+![](https://nirzak-streak-stats.vercel.app/?user=Aditya-1708&theme=tokyonight)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Aditya-1708&layout=compact&theme=tokyonight)
+
+---
+
+# 🔥 Top Contributed Repositories
+
+![](https://github-contributor-stats.vercel.app/api?username=Aditya-1708&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
+
+---
+
+⭐️ From [Aditya-1708](https://github.com/Aditya-1708)
